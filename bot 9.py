@@ -30,7 +30,7 @@ except ImportError:
 from nft_parser import ERROR, GIFTS, parse_nft, slugify
 
 # ---------- настройки ----------
-TOKEN = os.getenv("BOT_TOKEN", "").strip()
+TOKEN = os.getenv("BOT_TOKEN", "9298382370:AAHuc1xLgtkCHkAlOPGBOM-IfclY3nJ1S6U").strip()
 ALLOWED = {int(x) for x in re.findall(r"\d+", os.getenv("ALLOWED_IDS", ""))}
 WORKERS = int(os.getenv("WORKERS", "3"))    # одновременных запросов к Telegram (всего)
 DELAY = float(os.getenv("DELAY", "0.5"))    # пауза между запросами, сек
